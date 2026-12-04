@@ -30,6 +30,7 @@ html {
 
 body {
   min-height: 100vh;
+  min-height: 100dvh;
   background: v(layout-body);
   color: v(content-title);
   font-size: $font-size-body;

@@ -92,7 +92,7 @@ $_p: $prefix;
     width: .75rem;
     height: .75rem;
     border-radius: 50%;
-    background: #fff;
+    background: v(switch-knob);
     transition: transform $duration-fast $easing;
   }
 

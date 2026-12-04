@@ -117,6 +117,7 @@ Os tokens viram variáveis CSS e podem ser usados direto no CSS: `var(--ms-conte
 | Texto | `content-title`, `content-base`, `content-placeholder`, `content-primary`, `content-brand`, `content-on-color` |
 | Superfícies | `layout-body`, `layout-surface`, `layout-spotlight`, `layout-brand`, `layout-border`, `layout-overlay` |
 | Interativos | `interactive-primary(-hover, -fg)`, `interactive-secondary(-hover)`, `interactive-destructive(-hover, -fg)` |
+| Controles | `select-arrow` (cor da seta do `select`; gera `--ms-select-icon` em cada tema), `switch-knob` |
 | Status | `positive`, `warning`, `negative`, `info`, `neutral` (cada um com `-fg` e `-bg`) |
 | Marca | `promote`, `promote-alt`, `promote-fg` |
 | Outros | `highlight-focus`, `ring-shadow`, `selection`, `terminal-*`, `font-sans`, `font-mono`, `radius-*`, `shadow-*` |
@@ -182,6 +183,7 @@ Todas as classes do `mpanel.css` existem no pacote. Mudanças:
 npm install
 npm run build    # gera dist/*.css e dist/*.min.css
 npm run watch    # recompila ao salvar
+npm test         # compila cada import público (bundles e parciais)
 ```
 
 ## Estrutura

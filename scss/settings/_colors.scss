@@ -83,6 +83,9 @@ $theme-light: (
   "interactive-destructive": $red-500,
   "interactive-destructive-hover": $red-600,
   "interactive-destructive-fg": $white,
+  // Controles
+  "select-arrow": $zinc-500,
+  "switch-knob": $white,
   // Foco
   "highlight-focus": $gray-800,
   "ring-shadow": $gray-300,
@@ -132,6 +135,8 @@ $theme-dark: (
   "interactive-destructive": $red-300,
   "interactive-destructive-hover": $red-400,
   "interactive-destructive-fg": $zinc-800,
+  "select-arrow": $zinc-400,
+  "switch-knob": $white,
   "highlight-focus": $gray-300,
   "ring-shadow": $gray-500,
   "promote": $magenta-500,
