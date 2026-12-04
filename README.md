@@ -111,6 +111,8 @@ Mixins: `type`, `media-down`, `media-up`, `media-between`, `dark`, `focus-ring`,
 
 Também funciona em um trecho da página: `<section data-theme="dark">`.
 
+Os tokens (variáveis CSS) seguem o trecho nos dois sentidos. Já o mixin `dark` olha para os ancestrais: ele funciona num trecho escuro dentro de página clara, mas **não** desliga num trecho `data-theme="light"` dentro de página escura. Nesse caso, prefira os tokens (`ms.v(…)`) ao mixin.
+
 Os tokens viram variáveis CSS e podem ser usados direto no CSS: `var(--ms-content-title)`, `var(--ms-layout-surface)`, `var(--ms-promote)`…
 
 | Grupo | Tokens |
