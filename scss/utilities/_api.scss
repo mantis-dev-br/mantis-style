@@ -189,7 +189,7 @@ $utilities: (
   "width": (property: width, class: "w", responsive: true, values: ("full": 100%, "auto": auto, "fit": fit-content, "half": 50%, "screen": 100vw)),
   "height": (property: height, class: "h", values: ("full": 100%, "auto": auto, "screen": 100vh, "dvh": 100dvh)),
   "min-width": (property: min-width, class: "min-w", values: ("0": 0, "full": 100%)),
-  "min-height": (property: min-height, class: "min-h", values: ("0": 0, "full": 100%, "screen": 100vh)),
+  "min-height": (property: min-height, class: "min-h", values: ("0": 0, "full": 100%, "screen": 100vh, "dvh": 100dvh)),
   "max-width": (property: max-width, class: "max-w", values: (
     "page": $container-max-width,
     "prose": 72ch,

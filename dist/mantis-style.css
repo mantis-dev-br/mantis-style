@@ -208,6 +208,7 @@ html {
 
 body {
   min-height: 100vh;
+  min-height: 100dvh;
   background: var(--ms-layout-body);
   color: var(--ms-content-title);
   font-size: 0.875rem;
@@ -593,6 +594,7 @@ dialog::backdrop {
   --ms-app-nav: 16rem;
   display: grid;
   min-height: 100vh;
+  min-height: 100dvh;
   grid-template: "header header" var(--ms-app-header) "nav main" 1fr/var(--ms-app-nav) 1fr;
 }
 .app[data-collapsed] {
@@ -624,6 +626,7 @@ dialog::backdrop {
   position: sticky;
   top: var(--ms-app-header);
   height: calc(100vh - var(--ms-app-header));
+  height: calc(100dvh - var(--ms-app-header));
   overflow: auto;
   padding: 0.75rem;
   background: var(--ms-layout-surface);
@@ -2201,6 +2204,7 @@ dialog::backdrop {
   width: 100%;
   max-width: 37.5rem;
   max-height: 90vh;
+  max-height: 90dvh;
   overflow: hidden;
   border-radius: var(--ms-radius-md);
   background: var(--ms-layout-surface);
@@ -4050,6 +4054,10 @@ dialog.modal::backdrop {
 
 .min-h-screen {
   min-height: 100vh;
+}
+
+.min-h-dvh {
+  min-height: 100dvh;
 }
 
 .max-w-page {

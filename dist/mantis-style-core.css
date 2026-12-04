@@ -208,6 +208,7 @@ html {
 
 body {
   min-height: 100vh;
+  min-height: 100dvh;
   background: var(--ms-layout-body);
   color: var(--ms-content-title);
   font-size: 0.875rem;

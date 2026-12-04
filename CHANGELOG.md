@@ -3,6 +3,8 @@
 ## Não publicado
 
 - A seta do `select` e a bolinha do `switch` seguem o tema. Novos tokens: `select-arrow` (gera a variável `--ms-select-icon`, uma por tema) e `switch-knob`. No tema escuro, a seta deixa de ficar cinza-escura.
+- Casca de app, `body` e `modal` usam `100dvh`/`90dvh` depois do `100vh`/`90vh`, para caber na tela do celular com a barra do navegador visível. Navegadores sem `dvh` continuam com `vh`.
+- Nova utilidade `min-h-dvh`. `h-screen` e `min-h-screen` continuam com `100vh`.
 - `sass` fixado na versão 1.108.2 para o build.
 
 ## 1.0.0 — 2026-11-16

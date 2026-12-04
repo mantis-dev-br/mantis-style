@@ -18,6 +18,7 @@ $_w: "--#{$var-prefix}app-nav";
   #{$_w}: #{$app-nav-width};
   display: grid;
   min-height: 100vh;
+  min-height: 100dvh;
   grid-template:
     "header header" var(#{$_h})
     "nav main" 1fr
@@ -51,6 +52,7 @@ $_w: "--#{$var-prefix}app-nav";
     position: sticky;
     top: var(#{$_h});
     height: calc(100vh - var(#{$_h}));
+    height: calc(100dvh - var(#{$_h}));
     overflow: auto;
     padding: space(micro);
     background: v(layout-surface);
