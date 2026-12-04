@@ -1,5 +1,9 @@
 # Changelog
 
+## Não publicado
+
+- `sass` fixado na versão 1.108.2 para o build.
+
 ## 1.0.0 — 2026-11-16
 
 Primeira versão, extraída do `mpanel/mpanel.css`.
