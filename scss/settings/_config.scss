@@ -25,6 +25,10 @@ $enable-reduced-motion: true !default;
 /// Gera as variantes responsivas das utilidades (md:p-mini, lg:hidden...).
 $enable-responsive-utilities: true !default;
 
+/// Breakpoints que geram variantes responsivas. null = todos de $breakpoints.
+/// Ex.: ("lg", "md") gera só lg: e md:, e o CSS fica menor.
+$utility-breakpoints: null !default;
+
 /// Força !important em todas as utilidades (como o Bootstrap).
 $enable-important-utilities: false !default;
 

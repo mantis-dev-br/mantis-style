@@ -77,6 +77,7 @@ Principais opções (veja `scss/settings/`):
 | `$enable-dark-mode` | `true` | Gera o tema escuro |
 | `$enable-auto-dark-mode` | `true` | Sem `data-theme`, segue o sistema operacional |
 | `$enable-responsive-utilities` | `true` | Gera `md:`, `lg:`… |
+| `$utility-breakpoints` | `null` (todos) | Quais breakpoints geram variantes. Ex.: `("lg", "md")` |
 | `$enable-important-utilities` | `false` | `!important` em todas as utilidades |
 | `$theme-light` / `$theme-dark` | — | Mapas completos dos tokens |
 | `$type-scale`, `$spacers`, `$radii`, `$shadows`, `$breakpoints` | — | Escalas |
@@ -130,6 +131,8 @@ Os tokens viram variáveis CSS e podem ser usados direto no CSS: `var(--ms-conte
 - **Sombra:** level1 a level4
 - **Breakpoints:** sm 640 · md 768 · lg 1024 · xl 1280
 
+`px`, `py`, `mx` e `my` usam propriedades lógicas (`padding-inline`, `margin-block`…), que acompanham a direção do texto. `pt`, `pr`, `pb`, `pl`, `mt`, `mr`, `mb` e `ml` usam as físicas (`padding-top`, `margin-left`…).
+
 ## Responsivo (desktop-first)
 
 Igual ao mpanel: o prefixo vale **abaixo** da largura.
@@ -141,6 +144,29 @@ Igual ao mpanel: o prefixo vale **abaixo** da largura.
 ```
 
 Têm variante responsiva: tipografia, alinhamento de texto, espaçamentos, display, flex, grid, largura, posição e ordem.
+
+## Tamanho do CSS
+
+O bundle completo traz todas as utilidades com as variantes responsivas. Para reduzir:
+
+| Configuração | Minificado | gzip |
+|---|---|---|
+| padrão | 101 KB | 16,8 KB |
+| `$utility-breakpoints: ("lg", "md")` | 80 KB | 14,3 KB |
+| `$utility-breakpoints: ("md")` | 70 KB | 13,0 KB |
+| `$enable-responsive-utilities: false` | 59 KB | 11,7 KB |
+
+Também dá para carregar só o que o projeto usa (veja [Arquivos de import](#arquivos-de-import)) ou remover no build as classes que não aparecem no HTML. Com o [PurgeCSS](https://purgecss.com), use um extrator que aceite `:`, senão ele remove as variantes como `md:p-mini`. Proteja também o que só aparece pelo JS (tema, estados):
+
+```js
+// purgecss.config.mjs
+export default {
+  content: ["src/**/*.html", "src/**/*.js"],
+  css: ["node_modules/mantis-style/dist/mantis-style.css"],
+  defaultExtractor: (conteudo) => conteudo.match(/[\w:-]+/g) || [],
+  safelist: { greedy: [/data-theme/, /^is-/, /aria-/, /data-(collapsed|nav-open)/] },
+};
+```
 
 ## Componentes
 

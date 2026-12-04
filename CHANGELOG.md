@@ -2,6 +2,8 @@
 
 ## Não publicado
 
+- Nova configuração `$utility-breakpoints`: escolhe quais breakpoints geram variantes responsivas. O padrão (`null`) gera todos, como antes. Com `("lg", "md")`, o bundle minificado cai de 101 KB para 80 KB (gzip de 16,8 KB para 14,3 KB).
+- README: como reduzir o CSS (breakpoints, imports parciais e PurgeCSS com extrator para `md:`) e quais utilidades de espaçamento usam propriedades lógicas.
 - Tooltip (`data-tooltip`) passa do `::after` para o `::before`. Num elemento que já usava `::after`, como `check`, `radio` ou `switch`, o tooltip não substitui mais o desenho do componente. CSS próprio que mirava `[data-tooltip]::after` precisa mirar `::before`. O README explica como deixar o tooltip acessível.
 - README: o que `aria-disabled` e `.is-disabled` fazem e não fazem num botão.
 - A seta do `select` e a bolinha do `switch` seguem o tema. Novos tokens: `select-arrow` (gera a variável `--ms-select-icon`, uma por tema) e `switch-knob`. No tema escuro, a seta deixa de ficar cinza-escura.

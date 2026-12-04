@@ -25,6 +25,8 @@ const casos = [
   ["configuração com prefixo", `@use "pkg:mantis-style" with ($prefix: "ms-", $enable-auto-dark-mode: false, $utilities-disabled: ("opacity"));`],
   ["sobrescrita de tokens", `@use "pkg:mantis-style" with ($theme-light-overrides: ("promote": #0a7cff, "select-arrow": #333));`],
   ["sem tema escuro", `@use "pkg:mantis-style/core" with ($enable-dark-mode: false);`],
+  ["breakpoints escolhidos", `@use "pkg:mantis-style" with ($utility-breakpoints: ("lg", "md"));`],
+  ["um breakpoint só", `@use "pkg:mantis-style/utilities" with ($utility-breakpoints: ("md"));`],
   ...["base", "layout", "components", "utilities"].flatMap((pasta) =>
     parciais(pasta).map((url) => [url.replace("pkg:mantis-style/", ""), `@use "${url}";`]),
   ),
