@@ -29,6 +29,7 @@ $gray-800: #292929 !default;
 
 $magenta-100: #fccbd7 !default;
 $magenta-500: #cf0489 !default;
+$magenta-600: #be047e !default;
 
 $green-100: #e6fcd7 !default;
 $green-200: #a6f0a8 !default;
@@ -91,6 +92,7 @@ $theme-light: (
   "ring-shadow": $gray-300,
   // Destaque da marca
   "promote": $magenta-500,
+  "promote-hover": $magenta-600,
   "promote-alt": $magenta-100,
   "promote-fg": $zinc-50,
   // Status
@@ -140,6 +142,7 @@ $theme-dark: (
   "highlight-focus": $gray-300,
   "ring-shadow": $gray-500,
   "promote": $magenta-500,
+  "promote-hover": $magenta-600,
   "promote-alt": color.change($magenta-500, $alpha: .24),
   "promote-fg": $zinc-50,
   "positive": $green-500,

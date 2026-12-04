@@ -2,6 +2,7 @@
 
 ## Não publicado
 
+- Novo token `promote-hover`. O hover do `btn-promote` troca o fundo por ele, como os outros botões, em vez de escurecer o botão inteiro com `filter` (que também alterava o texto).
 - README: o mixin `dark` não desliga num trecho `data-theme="light"` dentro de página escura; para cor, use os tokens.
 - Nova configuração `$utility-breakpoints`: escolhe quais breakpoints geram variantes responsivas. O padrão (`null`) gera todos, como antes. Com `("lg", "md")`, o bundle minificado cai de 101 KB para 80 KB (gzip de 16,8 KB para 14,3 KB).
 - README: como reduzir o CSS (breakpoints, imports parciais e PurgeCSS com extrator para `md:`) e quais utilidades de espaçamento usam propriedades lógicas.

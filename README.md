@@ -122,7 +122,7 @@ Os tokens viram variáveis CSS e podem ser usados direto no CSS: `var(--ms-conte
 | Interativos | `interactive-primary(-hover, -fg)`, `interactive-secondary(-hover)`, `interactive-destructive(-hover, -fg)` |
 | Controles | `select-arrow` (cor da seta do `select`; gera `--ms-select-icon` em cada tema), `switch-knob` |
 | Status | `positive`, `warning`, `negative`, `info`, `neutral` (cada um com `-fg` e `-bg`) |
-| Marca | `promote`, `promote-alt`, `promote-fg` |
+| Marca | `promote`, `promote-hover`, `promote-alt`, `promote-fg` |
 | Outros | `highlight-focus`, `ring-shadow`, `selection`, `terminal-*`, `font-sans`, `font-mono`, `radius-*`, `shadow-*` |
 
 ## Escalas
