@@ -284,12 +284,21 @@ $utilities: map.merge($utilities, $utilities-extra);
 // md: vence lg: em telas pequenas porque vem depois.
 @if $enable-responsive-utilities {
   $_bps: map.keys($breakpoints);
+  @if $utility-breakpoints != null {
+    @each $bp in $utility-breakpoints {
+      @if not map.has-key($breakpoints, $bp) {
+        @error "mantis-style: '#{$bp}' em $utility-breakpoints não existe em $breakpoints. Opções: #{$_bps}";
+      }
+    }
+  }
   @for $i from list.length($_bps) through 1 {
     $bp: list.nth($_bps, $i);
-    @include media-down($bp) {
-      @each $_, $utility in $utilities {
-        @if map.get($utility, responsive) == true {
-          @include generate-utility($utility, "#{$bp}\\:");
+    @if $utility-breakpoints == null or list.index($utility-breakpoints, $bp) != null {
+      @include media-down($bp) {
+        @each $_, $utility in $utilities {
+          @if map.get($utility, responsive) == true {
+            @include generate-utility($utility, "#{$bp}\\:");
+          }
         }
       }
     }
