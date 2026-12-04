@@ -1,13 +1,18 @@
 // ============================================================
 // Tooltip só com CSS
-// <button class="btn" data-tooltip="Copiar">…</button>
+// <button class="btn" data-tooltip="Copiar" aria-label="Copiar">…</button>
 // Abaixo do elemento: data-tooltip-pos="bottom"
+// Usa ::before: check, radio, switch e outros componentes usam ::before.
+// Não vale em <input> nem em elementos que já usam ::before
+// (divider-label, itens do breadcrumb). O texto do atributo não é lido
+// por leitor de tela de forma confiável: repita-o em aria-label ou
+// aria-describedby.
 // ============================================================
 @use "../tools" as *;
 
 :where([data-tooltip]) { position: relative; }
 
-[data-tooltip]::after {
+[data-tooltip]::before {
   content: attr(data-tooltip);
   position: absolute;
   bottom: calc(100% + .5rem);
@@ -27,13 +32,13 @@
   transition: opacity $duration-fast $easing, transform $duration-fast $easing;
 }
 
-[data-tooltip]:hover::after,
-[data-tooltip]:focus-visible::after {
+[data-tooltip]:hover::before,
+[data-tooltip]:focus-visible::before {
   opacity: 1;
   transform: translate(-50%, 0);
 }
 
-[data-tooltip-pos="bottom"]::after {
+[data-tooltip-pos="bottom"]::before {
   top: calc(100% + .5rem);
   bottom: auto;
   transform: translate(-50%, -.25rem);
