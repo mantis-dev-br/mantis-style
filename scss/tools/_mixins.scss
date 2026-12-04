@@ -42,6 +42,9 @@
 
 /// Estilos só no tema escuro (explícito ou pelo sistema operacional).
 /// Use dentro de um seletor: .logo { @include dark { filter: invert(1); } }
+/// Limitação: olha os ancestrais, então um trecho data-theme="light"
+/// dentro de página escura continua recebendo estes estilos. Para cor,
+/// prefira os tokens (v(...)), que seguem o trecho nos dois sentidos.
 @mixin dark {
   @if s.$enable-dark-mode {
     [#{s.$theme-attribute}="dark"] & { @content; }

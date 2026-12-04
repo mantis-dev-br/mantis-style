@@ -22,7 +22,7 @@ Instale como dependência (projetos autorizados):
 
 ```bash
 npm install github:mantis-dev-br/mantis-style          # direto do GitHub
-npm install github:mantis-dev-br/mantis-style#v1.0.0   # versão fixa (tag)
+npm install github:mantis-dev-br/mantis-style#v1.1.0   # versão fixa (tag)
 npm install ../caminho/para/mantis-style             # pasta local
 ```
 
@@ -111,6 +111,8 @@ Mixins: `type`, `media-down`, `media-up`, `media-between`, `dark`, `focus-ring`,
 
 Também funciona em um trecho da página: `<section data-theme="dark">`.
 
+Os tokens (variáveis CSS) seguem o trecho nos dois sentidos. Já o mixin `dark` olha para os ancestrais: ele funciona num trecho escuro dentro de página clara, mas **não** desliga num trecho `data-theme="light"` dentro de página escura. Nesse caso, prefira os tokens (`ms.v(…)`) ao mixin.
+
 Os tokens viram variáveis CSS e podem ser usados direto no CSS: `var(--ms-content-title)`, `var(--ms-layout-surface)`, `var(--ms-promote)`…
 
 | Grupo | Tokens |
@@ -120,7 +122,7 @@ Os tokens viram variáveis CSS e podem ser usados direto no CSS: `var(--ms-conte
 | Interativos | `interactive-primary(-hover, -fg)`, `interactive-secondary(-hover)`, `interactive-destructive(-hover, -fg)` |
 | Controles | `select-arrow` (cor da seta do `select`; gera `--ms-select-icon` em cada tema), `switch-knob` |
 | Status | `positive`, `warning`, `negative`, `info`, `neutral` (cada um com `-fg` e `-bg`) |
-| Marca | `promote`, `promote-alt`, `promote-fg` |
+| Marca | `promote`, `promote-hover`, `promote-alt`, `promote-fg` |
 | Outros | `highlight-focus`, `ring-shadow`, `selection`, `terminal-*`, `font-sans`, `font-mono`, `radius-*`, `shadow-*` |
 
 ## Escalas

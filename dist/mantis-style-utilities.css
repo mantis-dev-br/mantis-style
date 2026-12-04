@@ -53,6 +53,7 @@
   --ms-highlight-focus: #292929;
   --ms-ring-shadow: #bebebe;
   --ms-promote: #cf0489;
+  --ms-promote-hover: #be047e;
   --ms-promote-alt: #fccbd7;
   --ms-promote-fg: #f4f4f5;
   --ms-positive: #27ac29;
@@ -103,6 +104,7 @@
     --ms-highlight-focus: #bebebe;
     --ms-ring-shadow: #7e7e7e;
     --ms-promote: #cf0489;
+    --ms-promote-hover: #be047e;
     --ms-promote-alt: rgba(207, 4, 137, 0.24);
     --ms-promote-fg: #f4f4f5;
     --ms-positive: #27ac29;
@@ -156,6 +158,7 @@
   --ms-highlight-focus: #bebebe;
   --ms-ring-shadow: #7e7e7e;
   --ms-promote: #cf0489;
+  --ms-promote-hover: #be047e;
   --ms-promote-alt: rgba(207, 4, 137, 0.24);
   --ms-promote-fg: #f4f4f5;
   --ms-positive: #27ac29;

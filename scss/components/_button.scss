@@ -71,7 +71,7 @@
   &-promote {
     background: v(promote);
     color: v(promote-fg);
-    &:hover:not(:disabled) { filter: brightness(.92); }
+    &:hover:not(:disabled) { background: v(promote-hover); }
   }
 
   // Botão só com ícone (quadrado)
