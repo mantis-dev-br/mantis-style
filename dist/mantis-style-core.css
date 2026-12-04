@@ -49,6 +49,8 @@
   --ms-interactive-destructive: #f43a29;
   --ms-interactive-destructive-hover: #d11e1d;
   --ms-interactive-destructive-fg: #fff;
+  --ms-select-arrow: #70707b;
+  --ms-switch-knob: #fff;
   --ms-highlight-focus: #292929;
   --ms-ring-shadow: #bebebe;
   --ms-promote: #cf0489;
@@ -71,6 +73,7 @@
   --ms-neutral-bg: #e4e4e7;
   --ms-terminal-bg: #18181b;
   --ms-selection: rgba(207, 4, 137, 0.2);
+  --ms-select-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='rgb(112,112,123)' stroke-opacity='1' stroke-width='1.5'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
   color-scheme: light;
 }
 
@@ -96,6 +99,8 @@
     --ms-interactive-destructive: #fb9d7e;
     --ms-interactive-destructive-hover: #f8775d;
     --ms-interactive-destructive-fg: #18181b;
+    --ms-select-arrow: #a0a0ab;
+    --ms-switch-knob: #fff;
     --ms-highlight-focus: #bebebe;
     --ms-ring-shadow: #7e7e7e;
     --ms-promote: #cf0489;
@@ -118,6 +123,7 @@
     --ms-neutral-bg: #3f3f46;
     --ms-terminal-bg: #0f0f11;
     --ms-selection: rgba(207, 4, 137, 0.32);
+    --ms-select-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='rgb(160,160,171)' stroke-opacity='1' stroke-width='1.5'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
     --ms-shadow-level1: 0 1px 2px rgba(0, 0, 0, 0.32);
     --ms-shadow-level2: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.32);
     --ms-shadow-level3: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.4);
@@ -146,6 +152,8 @@
   --ms-interactive-destructive: #fb9d7e;
   --ms-interactive-destructive-hover: #f8775d;
   --ms-interactive-destructive-fg: #18181b;
+  --ms-select-arrow: #a0a0ab;
+  --ms-switch-knob: #fff;
   --ms-highlight-focus: #bebebe;
   --ms-ring-shadow: #7e7e7e;
   --ms-promote: #cf0489;
@@ -168,6 +176,7 @@
   --ms-neutral-bg: #3f3f46;
   --ms-terminal-bg: #0f0f11;
   --ms-selection: rgba(207, 4, 137, 0.32);
+  --ms-select-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='rgb(160,160,171)' stroke-opacity='1' stroke-width='1.5'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
   --ms-shadow-level1: 0 1px 2px rgba(0, 0, 0, 0.32);
   --ms-shadow-level2: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.32);
   --ms-shadow-level3: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.4);

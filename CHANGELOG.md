@@ -2,6 +2,7 @@
 
 ## Não publicado
 
+- A seta do `select` e a bolinha do `switch` seguem o tema. Novos tokens: `select-arrow` (gera a variável `--ms-select-icon`, uma por tema) e `switch-knob`. No tema escuro, a seta deixa de ficar cinza-escura.
 - `sass` fixado na versão 1.108.2 para o build.
 
 ## 1.0.0 — 2026-11-16
