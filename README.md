@@ -162,6 +162,8 @@ Têm variante responsiva: tipografia, alinhamento de texto, espaçamentos, displ
 
 Estados seguem ARIA: `aria-selected="true"` (aba), `aria-pressed="true"` (chip), `aria-current="page"` (nav, paginação), `aria-invalid="true"` (campo), `:disabled`/`aria-disabled`. As classes `.is-active` e `.is-disabled` também funcionam.
 
+**Botão desabilitado.** Prefira `<button disabled>`: o navegador bloqueia clique e teclado. `aria-disabled="true"` e `.is-disabled` só mudam o visual e bloqueiam o mouse; o Enter ainda ativa o elemento. Quem usa precisa bloquear a ação no JS e, num link (`<a class="btn">`), remover o `href` enquanto estiver desabilitado.
+
 **Tooltip.** `data-tooltip` mostra o texto do atributo no `::before` do elemento. Repita o texto em `aria-label` (ou num elemento ligado por `aria-describedby`), porque leitores de tela não leem o atributo de forma confiável. Não funciona em `<input>`: ponha no rótulo (`check-label`) ou num invólucro. Também não combina com elementos que já usam `::before` (`divider-label` e itens do `breadcrumb`).
 
 ```html
