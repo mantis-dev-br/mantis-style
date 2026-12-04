@@ -2,6 +2,7 @@
 
 ## Não publicado
 
+- Tooltip (`data-tooltip`) passa do `::after` para o `::before`. Num elemento que já usava `::after`, como `check`, `radio` ou `switch`, o tooltip não substitui mais o desenho do componente. CSS próprio que mirava `[data-tooltip]::after` precisa mirar `::before`. O README explica como deixar o tooltip acessível.
 - A seta do `select` e a bolinha do `switch` seguem o tema. Novos tokens: `select-arrow` (gera a variável `--ms-select-icon`, uma por tema) e `switch-knob`. No tema escuro, a seta deixa de ficar cinza-escura.
 - Casca de app, `body` e `modal` usam `100dvh`/`90dvh` depois do `100vh`/`90vh`, para caber na tela do celular com a barra do navegador visível. Navegadores sem `dvh` continuam com `vh`.
 - Nova utilidade `min-h-dvh`. `h-screen` e `min-h-screen` continuam com `100vh`.
