@@ -1,6 +1,6 @@
 {
   "name": "mantis-style",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Design system Mantis em SCSS: tokens, temas claro/escuro, reboot, componentes e utilidades no estilo Tailwind.",
   "keywords": [
     "scss",

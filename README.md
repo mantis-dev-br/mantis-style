@@ -22,7 +22,7 @@ Instale como dependência (projetos autorizados):
 
 ```bash
 npm install github:mantis-dev-br/mantis-style          # direto do GitHub
-npm install github:mantis-dev-br/mantis-style#v1.0.0   # versão fixa (tag)
+npm install github:mantis-dev-br/mantis-style#v1.1.0   # versão fixa (tag)
 npm install ../caminho/para/mantis-style             # pasta local
 ```
 

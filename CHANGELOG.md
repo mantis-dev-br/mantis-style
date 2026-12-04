@@ -1,17 +1,32 @@
 # Changelog
 
-## Não publicado
+## 1.1.0 — 2026-12-04
 
-- Novo token `promote-hover`. O hover do `btn-promote` troca o fundo por ele, como os outros botões, em vez de escurecer o botão inteiro com `filter` (que também alterava o texto).
-- README: o mixin `dark` não desliga num trecho `data-theme="light"` dentro de página escura; para cor, use os tokens.
-- Nova configuração `$utility-breakpoints`: escolhe quais breakpoints geram variantes responsivas. O padrão (`null`) gera todos, como antes. Com `("lg", "md")`, o bundle minificado cai de 101 KB para 80 KB (gzip de 16,8 KB para 14,3 KB).
-- README: como reduzir o CSS (breakpoints, imports parciais e PurgeCSS com extrator para `md:`) e quais utilidades de espaçamento usam propriedades lógicas.
-- Tooltip (`data-tooltip`) passa do `::after` para o `::before`. Num elemento que já usava `::after`, como `check`, `radio` ou `switch`, o tooltip não substitui mais o desenho do componente. CSS próprio que mirava `[data-tooltip]::after` precisa mirar `::before`. O README explica como deixar o tooltip acessível.
-- README: o que `aria-disabled` e `.is-disabled` fazem e não fazem num botão.
-- A seta do `select` e a bolinha do `switch` seguem o tema. Novos tokens: `select-arrow` (gera a variável `--ms-select-icon`, uma por tema) e `switch-knob`. No tema escuro, a seta deixa de ficar cinza-escura.
-- Casca de app, `body` e `modal` usam `100dvh`/`90dvh` depois do `100vh`/`90vh`, para caber na tela do celular com a barra do navegador visível. Navegadores sem `dvh` continuam com `vh`.
-- Nova utilidade `min-h-dvh`. `h-screen` e `min-h-screen` continuam com `100vh`.
-- `sass` fixado na versão 1.108.2 para o build.
+Quem atualiza da 1.0.0 não precisa mexer no HTML nem na configuração. Única atenção: CSS próprio que estiliza o tooltip (veja Correções).
+
+### Novidades
+
+- `$utility-breakpoints`: escolhe quais breakpoints geram variantes responsivas. O padrão (`null`) gera todos, como antes. Com `("lg", "md")`, o bundle minificado cai de 101 KB para 80 KB (gzip de 16,8 KB para 14,3 KB).
+- Novos tokens: `select-arrow` (gera `--ms-select-icon`, uma por tema), `switch-knob` e `promote-hover`.
+- Nova utilidade `min-h-dvh`.
+
+### Correções
+
+- A seta do `select` e a bolinha do `switch` seguem o tema. No tema escuro, a seta deixa de ficar escura demais.
+- Tooltip (`data-tooltip`) passa do `::after` para o `::before`: em `check`, `radio` e `switch`, não apaga mais o desenho do componente. CSS próprio que mirava `[data-tooltip]::after` precisa mirar `::before`.
+- Casca de app, `body` e `modal` usam `100dvh`/`90dvh` depois de `100vh`/`90vh`, para caber na tela do celular com a barra do navegador visível. Navegadores sem `dvh` continuam com `vh`. `h-screen` e `min-h-screen` não mudam.
+- O hover do `btn-promote` troca o fundo pelo token `promote-hover`, como os outros botões, em vez de escurecer o botão inteiro com `filter`.
+
+### Documentação
+
+- Seção "Tamanho do CSS": medidas por configuração, imports parciais e PurgeCSS com extrator que preserva classes como `md:p-mini`.
+- Tooltip acessível e onde ele não vale; o que `aria-disabled` e `.is-disabled` fazem num botão.
+- Limitação do mixin `dark` dentro de trecho `data-theme="light"`.
+- Quais utilidades de espaçamento usam propriedades lógicas e quais usam físicas.
+
+### Build
+
+- `sass` fixado em 1.108.2.
 - `npm test` compila cada entrada pública do pacote, e o CI confere se o `dist` corresponde ao SCSS.
 
 ## 1.0.0 — 2026-11-16
