@@ -56,7 +56,8 @@
     "build": "npm run build:expanded && npm run build:min",
     "build:expanded": "sass --no-source-map scss/mantis-style.scss:dist/mantis-style.css scss/mantis-style-core.scss:dist/mantis-style-core.css scss/mantis-style-utilities.scss:dist/mantis-style-utilities.css",
     "build:min": "sass --no-source-map --style=compressed scss/mantis-style.scss:dist/mantis-style.min.css scss/mantis-style-core.scss:dist/mantis-style-core.min.css scss/mantis-style-utilities.scss:dist/mantis-style-utilities.min.css",
-    "watch": "sass --watch scss/mantis-style.scss:dist/mantis-style.css"
+    "watch": "sass --watch scss/mantis-style.scss:dist/mantis-style.css",
+    "test": "node scripts/testa-compilacao.mjs"
   },
   "devDependencies": {
     "sass": "1.108.2"

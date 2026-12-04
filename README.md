@@ -183,6 +183,7 @@ Todas as classes do `mpanel.css` existem no pacote. Mudanças:
 npm install
 npm run build    # gera dist/*.css e dist/*.min.css
 npm run watch    # recompila ao salvar
+npm test         # compila cada import público (bundles e parciais)
 ```
 
 ## Estrutura
